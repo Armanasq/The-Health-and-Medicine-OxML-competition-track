@@ -30,3 +30,23 @@ The notebook contains fold-based validation and reports multiple F1 variants, in
 The historical notebook is preserved as competition material. A new complete training run, an external test cohort, clinical validation and independent benchmark verification have not been performed as part of this documentation update. The implementation is not a clinical diagnostic system.
 
 No standalone software licence is specified. The competition data and pretrained weights are governed by their own terms.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
+## Citation
+
+Cite the repository for the competition implementation recorded here. Credit the competition organizers, data providers, pretrained models and any team contributions separately; this is not a peer-reviewed clinical study. Machine-readable citation metadata: [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{asgharpoor2023oxml,
+  author = {Asgharpoor Golroudbari, Arman},
+  title = {{OxML 2023 Health and Medicine: Carcinoma Classification Competition Notebook}},
+  year = {2023},
+  url = {https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track},
+  note = {Competition notebook; specify the revision used}
+}
+```

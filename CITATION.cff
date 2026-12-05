@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and identify the exact revision used."
+title: "OxML 2023 Health and Medicine: Carcinoma Classification Competition Notebook"
+type: software
+authors:
+  - family-names: "Asgharpoor Golroudbari"
+    given-names: "Arman"
+    orcid: "https://orcid.org/0000-0001-6271-4533"
+repository-code: "https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track"
+url: "https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track"
+preferred-citation:
+  type: generic
+  title: "OxML 2023 Health and Medicine: Carcinoma Classification Competition Notebook"
+  authors:
+    - family-names: "Asgharpoor Golroudbari"
+      given-names: "Arman"
+      orcid: "https://orcid.org/0000-0001-6271-4533"
+  year: 2023
+  url: "https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track"
